@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "dyuha_client",
+  "version": "${version}",
+  "name": "DYUHA CLIENT",
+  "description": "A dark purple Liquid Glass client-side utility menu.",
+  "authors": ["DYUHA"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.dyuha.client.DyuhaClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
